@@ -1,14 +1,32 @@
 #architecture
 
 ##overview
-    BACKEND0 (meta-data):                  reclass0
-                                            reclass1
-                                                :
-                                               |
-    CONNECTOR:                               maestro
-                                        /   /    |     \
-    CONFIGURATION MANAGER:      ansible  salt  cfengine  plain-files ...
-                                      |   |     |     |    |
-    BACKEND1 (concrete data):    [templates, configfiles, settings..], ...
-                                      |   |     |     |    |
-    MASCHINES:                       [host0][host1][host2][host3]...
+
+            BACKEND0 (meta-data):              BACKEND1 (concrete-data):
+                ,---------.                         ,---------.
+               |`----------'--.                    |`----------'--.
+               |  reclass0 |---'                   |  confix0  |---'
+               |           |s1 |                   |           |1  | <---.
+                `---------'    | .                  `---------'    | .   |
+                    `---------'    .                    `---------'    . |
+                        \                               /                |
+                          \| _______________________  |/                 |
+                           ,'                       `.                   |
+           CONNECTOR:     (       m a e s t r o       )                  |
+                           `._______________________,' \                 |
+                              /     /      |   _         \               |
+                             V     V       V  |C| ____     \             |
+                         __________       ___ |F||Temp|     |            |
+                        (==========      |   ||E||late|     |            |
+       CONFIGURATION    |\ Ansible |     | S ||n||    |     |(plain      |
+       MANAGEMENT:      || \       |     | a ||g|| j2 |     | files)     |
+                        ||  |~~~~~ |     | l ||i|| .. |     |           /
+                        ||  |~~~~~ |     | t ||n||    |     |         /
+                        ||  |~~~~~ |     |   ||e||    |     |       /
+                        (|  |______| . . |___||_||____|. .  |     /
+                         \  |                              /    /
+                           \| |      |      |  |   |     /    /
+                              |      |      |  |   |   /    /
+                              V      V      V  V   V  V   /
+                         [ host0 ][ host1 ] ... [ hostN ] 
+
