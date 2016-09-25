@@ -28,5 +28,5 @@
                            \| |      |      |  |   |     /    /
                               |      |      |  |   |   /    /
                               V      V      V  V   V  V   /
-                         [ host0 ][ host1 ] ... [ hostN ] 
+        MACHINES:         [ host0 ][ host1 ] ... [ hostN ] 
 
