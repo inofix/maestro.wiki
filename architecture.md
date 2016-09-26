@@ -17,7 +17,7 @@
                               /     /      |   _         \               |
                              V     V   _   V  |C| ____     \             |
                          __________   | | ___ |F||Temp|     |            |
-                        (==========   |d||   ||E||late|     |            |
+                        (=========='  |d||   ||E||late|     |            |
        CONFIGURATION    |\ Ansible |  |e|| S ||n||    |     |(plain      |
        MANAGEMENT:      || \       |  |b|| a ||g|| j2 |     | files)     |
                         ||  |~~~~~ |  |o|| l ||i|| .. |     |           /
@@ -28,5 +28,5 @@
                            \| |      |      |  |   |     /    /
                               |      |      |  |   |   /    /
                               V      V      V  V   V  V   /
-        MACHINES:         [ host0 ][ host1 ] ... [ hostN ] 
+        MACHINES:         [ host0 ][ host1 ] ... [ hostN ]
 
