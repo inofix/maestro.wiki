@@ -9,7 +9,7 @@
 *  split up the current reclass-env
  * split up private and public meta-data
 * connect various config management systems:
-* *  ansible
+ *  ansible
 
 ## 1.1 merge/unmerge: reorganize the process to automatically create customer based archives too
 
