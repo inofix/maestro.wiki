@@ -5,11 +5,11 @@
 * The new maestro is workdir oriented..
 * The private info is to be stored in one or more private repos, thus support for multiple reclass repos must be added.
 * create the repos for concrete config data
-** some configs are kept as complete files - split up public/project-specific and give access to all repos from maestro
+ * some configs are kept as complete files - split up public/project-specific and give access to all repos from maestro
 *  split up the current reclass-env
-** split up private and public meta-data
+ * split up private and public meta-data
 * connect various config management systems:
-** ansible
+* *  ansible
 
 ## 1.1 merge/unmerge: reorganize the process to automatically create customer based archives too
 
