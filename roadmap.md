@@ -11,10 +11,10 @@
 * connect various config management systems:
  *  ansible
 
-## 1.1 merge/unmerge: reorganize the process to automatically create customer based archives too
-
 ## 1.2 reorganize *-playbooks to work with galaxy roles
 * create a local .ansible.cfg file in the projectdir
+
+## 1.1 merge/unmerge: reorganize the process to automatically create customer based archives too
 
 ## Sidetask: create the repos for concrete config data
 * some configs are kept as complete files - split up public/project-specific and give access to all repos from maestro
