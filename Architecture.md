@@ -48,7 +48,7 @@ A visualization could look like this:
 
 Reclass is organized in classes and nodes, where nodes may reference classes and classes may reference other classes.
 
-Please find here a simple overview of how the classes can be structured (and how they are structured in more or less all of our projects) with reusability in mind. In fact we are using a public repo called commo-inv[3] both to show an example structure of a backend and for all the meta data that is not confidentail and generic (for example the application classes).
+Please find here a simple overview of how the classes can be structured (and how they are structured in more or less all of our projects) with reusability in mind. In fact we are using a public repo called [commo-inv](https://github.com/inofix/common-inv/)[3] both to show an example structure of a backend and for all the meta data that is not confidentail and generic (for example the application classes).
 
 
                   C L A S S   O R G A N I Z A T I O N
@@ -80,17 +80,17 @@ Please find here a simple overview of how the classes can be structured (and how
 
 ### Theory: Integration ###
 
-[Maestro](https://github.com/inofix/maestro)[1] primarily uses Ansible[4] to get tasks done. Ansible is very simple and has a minimum of requirements on the client side.
+[Maestro](https://github.com/inofix/maestro)[1] primarily uses [Ansible](https://www.ansible.com/)[4] to get tasks done. Ansible is very simple and has a minimum of requirements on the client side.
 
-Maestro has Ansible fully integrated with the common-playbooks[5] repository. This repository is actually thought to just store the plain playbooks which can then include whatever role it should (e.g. debops[6] role can be used). It is also possible to use more than one playbook repository equally.
+Maestro has Ansible fully integrated with the [common-playbooks](https://github.com/inofix/common-playbooks)[5] repository. This repository is actually thought to just store the plain playbooks which can then include whatever role it should (e.g. [debops](https://debops.org/)[6] role can be used). It is also possible to use more than one playbook repository equally.
 
-On some of our projects we have integrated salt[7] too, this is not a direct integration though: salt could use a reclass backend, we have defined transformation rules.
+On some of our projects we have integrated [salt](https://saltstack.com/)[7] too, this is not a direct integration though: salt could use a reclass backend, we have defined transformation rules.
 
-An old project that was started with cfengine2[8] was also integrated with maestro, here just the config files are organized via maestro.
+An old project that was started with [cfengine2](https://cfengine.com/)[8] was also integrated with maestro, here just the config files are organized via maestro.
 
 ### Reality: Ansible Playbooks shared on GitHub ###
 
-For the moment we have this interface between maestro and some ansible roles ready for the public eye: common-playbooks[5].
+For the moment we have this interface between maestro and some ansible roles ready for the public eye: [common-playbooks](https://github.com/inofix/common-playbooks)[5].
 
 The playbooks here should only call the roles needed and translate the reclass parameters for them. The recommendation is that the playbooks know only parameters starting with: "ansible_", "services__", and "app__".
 
