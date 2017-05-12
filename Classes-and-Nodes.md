@@ -1,3 +1,5 @@
+# Parameters in Classes and Nodes #
+
 Maestro[1] uses Reclass[2] to store the host parameters.
 
 Reclass is organized in classes and nodes, where nodes may reference classes and classes may reference other classes.
