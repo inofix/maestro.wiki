@@ -78,6 +78,8 @@ Please find here a simple overview of how the classes can be structured (and how
 
 ## Configuration Management ##
 
+### Theory: Integration ###
+
 Maestro[1] primarily uses Ansible[4] to get tasks done. Ansible is very simple and has a minimum of requirements on the client side.
 
 Maestro has Ansible fully integrated with the common-playbooks[5] repository. This repository is actually thought to just store the plain playbooks which can then include whatever role it should (e.g. debops[6] role can be used). It is also possible to use more than one playbook repository equally.
@@ -85,6 +87,12 @@ Maestro has Ansible fully integrated with the common-playbooks[5] repository. Th
 On some of our projects we have integrated salt[7] too, this is not a direct integration though: salt could use a reclass backend, we have defined transformation rules.
 
 An old project that was started with cfengine2[8] was also integrated with maestro, here just the config files are organized via maestro.
+
+### Reality: Ansible Playbooks shared on GitHub ###
+
+For the moment we have this interface between maestro and some ansible roles ready for the public eye: common-playbooks[5].
+
+The playbooks here should only call the roles needed and translate the reclass parameters for them. The recommendation is that the playbooks know only parameters starting with: "ansible_", "services__", and "app__".
 
 
 [[1] https://github.com/inofix/maestro](https://github.com/inofix/maestro)
