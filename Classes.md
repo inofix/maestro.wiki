@@ -5,7 +5,7 @@ Reclass is organized in classes and nodes, where nodes may reference classes and
 Please find here a simple overview of how the classes can be structured (and how they are structured in more or less all of our projects) with reusability in mind. In fact we are using a public repo called commo-inv[3] both to show an example structure of a backend and for all the meta data that is not confidentail and generic (for example the application classes).
 
 
-                  C L A S S   O R G A N I S A T I O N
+                  C L A S S   O R G A N I Z A T I O N
                   ===================================
 
 
