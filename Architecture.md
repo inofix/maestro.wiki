@@ -1,6 +1,13 @@
-# Architecture #
+# The Basic Concepts #
 
 ## Overview ##
+
+The central part of our host management solution is maestro[1] (maestro.sh for the moment, but will probably be maestro.py one day).
+
+Maestro gets parameterized by a reclass[2] backend.
+
+
+A visualization could look like this:
 
             BACKEND0 (meta-data):              BACKEND1 (concrete-data):
                 ,---------.                         ,---------.
