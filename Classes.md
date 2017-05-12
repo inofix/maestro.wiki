@@ -22,7 +22,7 @@ Please find here a simple overview of how the classes can be structured (and how
                              \          ^
                               \        /
 
-                                 (Node) 1------->n host (node + resources)
+                                 (Node) -------> host (node + resources)
 
                                    |
                                    |
