@@ -4,8 +4,11 @@
 
 The central part of our host management solution is maestro[1] (maestro.sh for the moment, but will probably be maestro.py one day).
 
-Maestro gets parameterized by a reclass[2] backend.
+Maestro gets parameterized by one or more reclass[2] backends.
 
+It supports a second backend type, which are simply plain config files, that can be stored in a repository (e.g. VCS).
+
+To get the parameters set, actions taken or config files copied to the respective host(s), maestro uses a third party configuration management solution. So why bother? Actually everything could also be done without maestro and/or reclass! Well, this solution here provides a common interface to multi project, heterogenous, situations: even if more than one configuration management solution are at place or when several projects have to be managed, many details can be managed quickly with one interface and on top become comparable and sharable.
 
 A visualization could look like this:
 
