@@ -4,7 +4,7 @@
 
 The central part of our host management solution is [maestro](https://github.com/inofix/maestro)[1] (maestro.sh for the moment, but will probably be maestro.py one day).
 
-Maestro gets parameterized by one or more reclass[2] backends.
+Maestro gets parameterized by one or more [reclass](http://reclass.pantsfullofunix.net/)[2] backends.
 
 It supports a second backend type, which are simply plain config files, that can be stored in a repository (e.g. VCS).
 
