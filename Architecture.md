@@ -2,7 +2,7 @@
 
 ## Overview ##
 
-The central part of our host management solution is [maestro](https://github.com/inofix/maestro)[1] (maestro.sh for the moment, but will probably be maestro.py one day).
+The central part of our host management solution is [maestro](https://github.com/inofix/maestro)[1](https://github.com/inofix/maestro/wiki/Architecture#) (maestro.sh for the moment, but will probably be maestro.py one day).
 
 Maestro gets parameterized by one or more reclass[2] backends.
 
