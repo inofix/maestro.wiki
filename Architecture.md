@@ -44,7 +44,7 @@ A visualization could look like this:
 
 ## Parameters in Classes and Nodes ##
 
-Maestro uses Reclass to store the host parameters.
+Maestro[1] uses Reclass[2] to store the host parameters.
 
 Reclass is organized in classes and nodes, where nodes may reference classes and classes may reference other classes.
 
@@ -76,9 +76,9 @@ Please find here a simple overview of how the classes can be structured (and how
 
                                 manager
 
+## Configuration Management ##
 
-
-
+Maestro[1] primarily uses Ansible[4] to get tasks done. Ansible is very simple and and has a minimum of requirements on the client side. Maestro has Ansible fully integrated with the 
 
 
 
@@ -87,3 +87,5 @@ Please find here a simple overview of how the classes can be structured (and how
 [[2] http://reclass.pantsfullofunix.net/](http://reclass.pantsfullofunix.net/)
 
 [[3] https://github.com/inofix/common-inv/](https://github.com/inofix/common-inv/)
+
+[[4] https://www.ansible.com/](https://www.ansible.com/)
