@@ -7,32 +7,26 @@ Please find here a simple overview of how the classes can be structured (and how
                   ===================================
 
 
-                             Locations
-             Admins
-                             n
-                 n           ^             Services 1----->n Applications
+                             location
+             admin
+                             ^             service -----> application
                  ^          /
-                  \        /                  n
+                  \        /
                    \      /                   ^
-                    n    n                   /
-                                            1
-                    Projects
-                                         Roles
-                           n
-                            ^            n
+                                             /
+                    projects
+                                         roles
+                            ^
                              \          ^
                               \        /
-                               n      n
 
-                                 (Node) 1------->n Hosts (Node+Resources)
+                                 (Node) 1------->n host (node + resources)
 
-                                   n
                                    |
                                    |
                                    v
-                                   n
 
-                                Managers
+                                manager
 
 
 
