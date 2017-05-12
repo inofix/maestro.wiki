@@ -1,6 +1,6 @@
-# architecture #
+# Architecture #
 
-## overview ##
+## Overview ##
 
             BACKEND0 (meta-data):              BACKEND1 (concrete-data):
                 ,---------.                         ,---------.
