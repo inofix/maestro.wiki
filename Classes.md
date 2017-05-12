@@ -11,8 +11,8 @@ Please find here a simple overview of how the classes can be structured (and how
 
                              location
              admin
-                             ^             service -----> application
-                 ^          /
+                             ^
+                 ^          /               service -----> application
                   \        /
                    \      /                   ^
                                              /
