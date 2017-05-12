@@ -95,6 +95,8 @@ For the moment we have this interface between maestro and some ansible roles rea
 The playbooks here should only call the roles needed and translate the reclass parameters for them. The recommendation is that the playbooks know only parameters starting with: "ansible_", "services__", and "app__".
 
 
+
+----
 [[1] https://github.com/inofix/maestro](https://github.com/inofix/maestro)
 
 [[2] http://reclass.pantsfullofunix.net/](http://reclass.pantsfullofunix.net/)
