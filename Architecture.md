@@ -2,7 +2,7 @@
 
 ## Overview ##
 
-The central part of our host management solution is [maestro](https://github.com/inofix/maestro)[1](https://github.com/inofix/maestro/wiki/Architecture#) (maestro.sh for the moment, but will probably be maestro.py one day).
+The central part of our host management solution is [maestro](https://github.com/inofix/maestro)[1] (maestro.sh for the moment, but will probably be maestro.py one day).
 
 Maestro gets parameterized by one or more reclass[2] backends.
 
@@ -44,7 +44,7 @@ A visualization could look like this:
 
 ## Parameters in Classes and Nodes ##
 
-Maestro[1] uses Reclass[2] to store the host parameters.
+[Maestro](https://github.com/inofix/maestro)[1] uses [Reclass](http://reclass.pantsfullofunix.net/)[2] to store the host parameters.
 
 Reclass is organized in classes and nodes, where nodes may reference classes and classes may reference other classes.
 
@@ -80,7 +80,7 @@ Please find here a simple overview of how the classes can be structured (and how
 
 ### Theory: Integration ###
 
-Maestro[1] primarily uses Ansible[4] to get tasks done. Ansible is very simple and has a minimum of requirements on the client side.
+[Maestro](https://github.com/inofix/maestro)[1] primarily uses Ansible[4] to get tasks done. Ansible is very simple and has a minimum of requirements on the client side.
 
 Maestro has Ansible fully integrated with the common-playbooks[5] repository. This repository is actually thought to just store the plain playbooks which can then include whatever role it should (e.g. debops[6] role can be used). It is also possible to use more than one playbook repository equally.
 
