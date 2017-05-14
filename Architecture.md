@@ -62,8 +62,8 @@ Please find here a simple overview of how the classes can be structured (and how
                   \        /
                    \      /                   ^
                                              /
-                    projects
-                                         roles
+                    project
+                                         role
                             ^
                              \          ^
                               \        /
