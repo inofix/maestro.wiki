@@ -46,7 +46,7 @@ A visualization could look like this:
 
 [Maestro](https://github.com/inofix/maestro)[1] uses [Reclass](http://reclass.pantsfullofunix.net/)[2] to store the host parameters.
 
-Reclass is organized in classes and nodes, where nodes may reference classes and classes may reference other classes.
+Reclass is organized in classes and nodes, where nodes may reference classes and classes may reference other classes. Classes can be seen as groups of nodes.
 
 Please find here a simple overview of how the classes can be structured (and how they are structured in more or less all of our projects) with reusability in mind. In fact we are using a public repo called [commo-inv](https://github.com/inofix/common-inv/)[3] both to show an example structure of a backend and for all the meta data that is not confidentail and generic (for example the application classes).
 
