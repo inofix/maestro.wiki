@@ -62,7 +62,7 @@ Please find here a simple overview of how the classes can be structured with reu
                              location
              admin
                              ^
-                 ^          /               service -----> application
+                 ^          /               service -----> app (application)
                   \        /
                    \      /                   ^
                                              /
@@ -81,24 +81,32 @@ Please find here a simple overview of how the classes can be structured with reu
                                 manager
 **Pic. 2:** Top-level classes and their relation to the 'node'
 
+Ideally the actual parameters are namespaced, i.e. preceeded with the class tree names they are initially defined in, either stored as dictionaries or in flat form, e.g.:
+* app[apache][config_files]
+* app__apache__config_files
+
+
+
 
 ## Configuration Management ##
 
-### Theory: Integration ###
+### Integration Overview ###
 
 [Maestro](https://github.com/inofix/maestro)[^1](https://github.com/inofix/maestro/wiki/Architecture/#footnote) primarily uses [Ansible](https://www.ansible.com/)[^4](https://github.com/inofix/maestro/wiki/Architecture/#footnote) to get tasks done. Ansible is very simple and has a minimum of requirements on the client side.
 
-Maestro has Ansible fully integrated with the [common-playbooks](https://github.com/inofix/common-playbooks)[^5](https://github.com/inofix/maestro/wiki/Architecture/#footnote) repository. This repository is actually thought to just store the plain playbooks which can then include whatever role it should (e.g. [debops](https://debops.org/)[^6](https://github.com/inofix/maestro/wiki/Architecture/#footnote) role can be used). It is also possible to use more than one playbook repository equally.
+Maestro has Ansible fully integrated with the [common-playbooks](https://github.com/inofix/common-playbooks)[^5](https://github.com/inofix/maestro/wiki/Architecture/#footnote) repository. This repository is actually thought to just store the plain playbooks which can then include whatever role you want (e.g. some third-party [debops](https://debops.org/)[^6](https://github.com/inofix/maestro/wiki/Architecture/#footnote) roles are already used).
 
-On some of our projects we have integrated [salt](https://saltstack.com/)[^7](https://github.com/inofix/maestro/wiki/Architecture/#footnote) too, this is not a direct integration though: salt could use a reclass backend, we have defined transformation rules.
+It is also possible to use more than one playbook repository at the same time, just by adding the working directory to the maestro config.
 
-An old project that was started with [cfengine2](https://cfengine.com/)[^8](https://github.com/inofix/maestro/wiki/Architecture/#footnote) was also integrated with maestro, here just the config files are organized via maestro.
+On some of our projects we have integrated [salt](https://saltstack.com/)[^7](https://github.com/inofix/maestro/wiki/Architecture/#footnote) too, this is not a direct integration yet though. Currently we defined transformation rules, but as salt is able to use a reclass backend, it would not be too hard to support an alternative CM.
 
-### Reality: Ansible Playbooks shared on GitHub ###
+An old project that was started with [cfengine2](https://cfengine.com/)[^8](https://github.com/inofix/maestro/wiki/Architecture/#footnote) was also integrated with maestro, here just the config files are organized via maestro the old code continues to work with them..
+
+### Ansible Playbooks ###
 
 For the moment we have this interface between maestro and some ansible roles ready for the public eye: [common-playbooks](https://github.com/inofix/common-playbooks)[^5](https://github.com/inofix/maestro/wiki/Architecture/#footnote).
 
-The playbooks here should only call the roles needed and translate the reclass parameters for them. The recommendation is that the playbooks know only parameters starting with: "ansible_", "services__", and "app__".
+
 
 
 
