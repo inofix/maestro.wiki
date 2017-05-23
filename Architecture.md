@@ -8,7 +8,11 @@ Maestro gets parameterized by one or more [reclass](http://reclass.pantsfullofun
 
 It supports a second backend type, which simply consists of plain config files, that can be stored in a repository (e.g. VCS). (See Pic. 1 for a visualization.)
 
-To get the parameters set, actions taken or config files copied to the respective host(s), maestro uses a third party configuration management solution. So why bother with this extra layer, as everything could also be done without maestro and/or reclass? Well, this solution here provides a common interface to multi project, heterogenous, situations: even if more than one configuration management solution is at place or when several projects have to be managed, with the little extra effort done once, many details can be managed quickly with one interface and on top the projects/hosts become comparable and sharable!
+To get the parameters set, actions taken or config files copied to the respective host(s), maestro uses a third party configuration management solution.
+
+>> So why bother with this extra layer, as everything could also be done without maestro and/or reclass?
+
+> Well, the solution here provides a common interface to multi project, heterogenous, situations: even if more than one configuration management solution is at place or when several projects have to be managed, with the little extra effort done once, many details can be managed quickly with one interface and on top the projects/hosts become comparable and sharable!
 
 
             BACKEND0 (meta-data):              BACKEND1 (concrete-data):
