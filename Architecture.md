@@ -116,7 +116,7 @@ A bit more translation work for the sake of interchangeability, reusability, and
 
 ## Visualization ##
 
-The json/yaml interface can easily be consumed (and even written) with the web-browser. We actually plan to provide a portlet for [liferay](https:www.liferay.com)[^9](https://github.com/inofix/maestro/wiki/Architecture/#footnote), as the portal already provides the permission management and it is one of our core services already.
+The json/yaml interface can easily be consumed (and even written) with the web-browser. We actually plan to provide a portlet for [liferay](https:www.liferay.com)[^9](https://github.com/inofix/maestro/wiki/Architecture/#footnote), as the portal already provides the permission management and it is one of our core services already. The web-view would also allow for nice graphs an for integration with other services, such as backup or monitoring.
 
 ----
 ##### footnote #####
