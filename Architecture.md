@@ -52,7 +52,7 @@ To get the parameters set, actions taken or config files copied to the respectiv
 
 Reclass is organized in classes and nodes, where nodes may reference classes and classes may reference other classes. Classes can be seen as groups of nodes.
 
-Please find here a simple overview of how the classes can be structured (and how they are structured in more or less all of our projects) with reusability in mind. In fact we are using a public repo called [commo-inv](https://github.com/inofix/common-inv/)[^3](https://github.com/inofix/maestro/wiki/Architecture/#footnote) both to show an example structure of a backend and for all the meta data that is not confidentail and generic (for example the application classes).
+Please find here a simple overview of how the classes can be structured with reusability in mind -- this is pretty much the way they are structured in all of our projects. In fact we are using a public repo called [commo-inv](https://github.com/inofix/common-inv/)[^3](https://github.com/inofix/maestro/wiki/Architecture/#footnote) both to show an example structure of a backend and for all the meta data that is not confidentail and generic (for example the application classes).
 
 
                   C L A S S   O R G A N I Z A T I O N
