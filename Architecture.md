@@ -44,6 +44,7 @@ To get the parameters set, actions taken or config files copied to the respectiv
         MACHINES:         [ host0 ][ host1 ] ... [ hostN ]
 **Pic. 1:** A visualization of how the elements fit together
 
+We plan to provide yaml and json interfaces to maestro, which will then be visualized on the web-browser by javascript and html.
 
 
 ## Parameters in Classes and Nodes ##
@@ -107,9 +108,15 @@ An old project that was started with [cfengine2](https://cfengine.com/)[^8](http
 
 For the moment we have this interface between maestro and some ansible roles ready for the public eye: [common-playbooks](https://github.com/inofix/common-playbooks)[^5](https://github.com/inofix/maestro/wiki/Architecture/#footnote).
 
+The maestro classes become ansible groups and can be used in the playbooks. It is recommended to only use the groups in the playbooks and base tests in the roles on parameters.
 
+Further, as mentioned above, the ideal would be to only use parameters defined in [commo-inv](https://github.com/inofix/common-inv/)[^3](https://github.com/inofix/maestro/wiki/Architecture/#footnote) (i.e. admin, app, host, location, and manager) in the playbooks. Those parameters can then be mapped to the parameters used in the roles.
 
+A bit more translation work for the sake of interchangeability, reusability, and comparability. 
 
+## Visualization ##
+
+The json/yaml interface can easily be consumed (and even written) with the web-browser. We actually plan to provide a portlet for [liferay](https:www.liferay.com)[^9](https://github.com/inofix/maestro/wiki/Architecture/#footnote), as the portal already provides the permission management and it is one of our core services already.
 
 ----
 ##### footnote #####
@@ -128,3 +135,5 @@ For the moment we have this interface between maestro and some ansible roles rea
 [[7] https://saltstack.com/](https://saltstack.com/)
 
 [[8] https://cfengine.com/](https://cfengine.com/)
+
+[[9] https:www.liferay.com](https:www.liferay.com)
