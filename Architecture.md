@@ -10,7 +10,6 @@ It supports a second backend type, which are simply plain config files, that can
 
 To get the parameters set, actions taken or config files copied to the respective host(s), maestro uses a third party configuration management solution. So why bother? Actually everything could also be done without maestro and/or reclass! Well, this solution here provides a common interface to multi project, heterogenous, situations: even if more than one configuration management solution are at place or when several projects have to be managed, many details can be managed quickly with one interface and on top become comparable and sharable.
 
-A visualization could look like this:
 
             BACKEND0 (meta-data):              BACKEND1 (concrete-data):
                 ,---------.                         ,---------.
@@ -39,6 +38,7 @@ A visualization could look like this:
                               |      |      |  |   |     /  /
                               V      V      V  V   V    V /
         MACHINES:         [ host0 ][ host1 ] ... [ hostN ]
+**Pic. 1:** A visualization of how the elements fit together
 
 
 
@@ -75,6 +75,8 @@ Please find here a simple overview of how the classes can be structured (and how
                                    v
 
                                 manager
+**Pic. 2:** Top-level classes and their relation to the 'node'
+
 
 ## Configuration Management ##
 
