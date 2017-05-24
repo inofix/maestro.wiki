@@ -86,7 +86,7 @@ Ideally the actual parameters are namespaced, i.e. preceeded with the class tree
 * app[apache][config_files]
 * app__apache__config_files
 
-As the parameters will often be overwritten in other classes, it is not always easy to find them. Maestro has several search options for this case. But to render life less complex, there is more one can do. Pic. 2 shows the relation of the classes. Wherever possible, let the outer classes define parameters and the inner classes consume resp. overwrite them, thus the outer classes are more generic and can easily be shared between projects or even publicly. As these "outer"-parameters have a better visibility, they are the first you want to use in your configuration management engine tasks -- while the parameters defined (and used) only in the inner classes, you might want to avoid in those tasks, as they might not be available in your next project.
+As the parameters will often be overwritten in other classes, it is not always easy to find them. Maestro has several search options for this case. But to render life less complex, there is more one can do. Pic. 2 shows the relation of the classes. Wherever possible, let the outer classes define parameters and the inner classes consume resp. overwrite them, thus the outer classes are more generic and can easily be shared between projects or even publicly. As these "outer"-parameters have a better visibility, they are the first ones you want to use in your configuration management engine tasks -- while you might want to avoid the parameters defined (and used) in the inner classes altogether in your tasks, as those might not be available in your next project.
 
 
 
